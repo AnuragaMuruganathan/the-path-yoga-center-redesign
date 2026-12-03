@@ -1,0 +1,18 @@
+{
+  "site": "thepathyogacenter",
+  "industry": "wellness",
+  "style": {
+    "primary": "#46 Tactile / Textural UI",
+    "supporting": ["#60 Typography-First Design"],
+    "layout": ["#63 Split-Screen Layout", "#62 Asymmetric Grid"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Helvetica Neue"],
+  "palette": ["#a54721", "#62735c", "#f2eee7"],
+  "hero": "cinnamon typographic panel beside a full-height original yoga portrait, joined by a compact practice index",
+  "sections": ["split hero", "asymmetric photo story", "class index with portrait", "three-column recovery bathhouse", "training ledger and photo", "full-bleed workshop index", "shala triptych", "four-tier package table", "editorial testimonials", "compact contact and footer"],
+  "motifs": ["circular path logomark", "architectural shala rooflines"],
+  "components": ["PracticeIndex", "TrainingLedger", "ShalaTriptych", "PackageTable"],
+  "header": "sticky vineyard bar, original white logo left, direct anchors right",
+  "footer": "short single-row cinnamon footer"
+}
